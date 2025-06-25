@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add any custom styles below */
+body {
+  @apply bg-gray-50;
+}
+
+button:focus {
+  @apply outline-none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply text-gray-900;
+}
+
+p {
+  @apply text-gray-700;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-800;
+}
